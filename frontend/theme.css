@@ -37,7 +37,11 @@
 .search-line [data-status], .stage-form [data-status] { flex-basis: 100% }
 .work-mat { padding: 1rem; background: var(--surface); border-left: .35rem solid var(--accent) }
 .fit-terms { justify-content: flex-start; gap: 1.25rem; flex-wrap: wrap }
-.seal-bundle { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(16rem,100%),1fr)); gap: 1rem }
+.seal-bundle, .round-bundle { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(16rem,100%),1fr)); gap: 1rem }
+.round-bundle { grid-template-columns: 1fr }
+.round-card { border-top-style: solid }
+.form-stack { display: grid; gap: 1rem }
+.incidental-form { border-top: 1px dashed var(--line); padding-top: .75rem }
 .seal-slip { border-top-style: dashed }
 .slip-top { justify-content: space-between }
 .seal-slip h3 { margin-top: .6rem }

@@ -3,9 +3,11 @@ from fastapi import APIRouter
 from castfit.catalogue import router as catalogue
 from castfit.demo import seed
 from castfit.projection import fit_slots
+from castfit.receiving import router as receiving
 from castfit.seals import router as seals
 
 router = APIRouter()
 router.include_router(catalogue)
 router.include_router(seals)
+router.include_router(receiving)
 JOBS = {"slot-fit": fit_slots}

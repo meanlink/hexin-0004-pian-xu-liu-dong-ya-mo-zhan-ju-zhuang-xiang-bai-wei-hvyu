@@ -13,5 +13,10 @@ export const casts = {
   },
   manifest: () => api('/seals'),
   stage: body => post('/seals', body),
-  changeSeal: (code, action) => post('/seals/' + encodeURIComponent(code) + '/' + action)
+  changeSeal: (code, action) => post('/seals/' + encodeURIComponent(code) + '/' + action),
+  receiving: () => api('/receiving'),
+  openRound: body => post('/receiving', body),
+  inspectRound: (code, body) => post('/receiving/' + encodeURIComponent(code) + '/inspect', body),
+  recordInspection: body => post('/receiving/record', body),
+  closeRound: code => post('/receiving/' + encodeURIComponent(code) + '/close')
 };
